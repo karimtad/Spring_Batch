@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spectatorEntries>
+    <spectatorEntry>
+        <spectatorId>1002</spectatorId>
+        <matchId>M02</matchId>
+        <entryTime>2025-12-30T19:10:00</entryTime>
+        <gate>G2</gate>
+        <ticketNumber>TCK-002</ticketNumber>
+        <age>28</age>
+        <nationality>SN</nationality>
+        <ticketType>Standard</ticketType>
+        <seatLocation>
+            <tribune>B</tribune>
+            <bloc>C2</bloc>
+            <rang>5</rang>
+            <siege>3</siege>
+        </seatLocation>
+    </spectatorEntry>
+</spectatorEntries>
